@@ -17,8 +17,8 @@
   ],
   "horizon_bars": 4,
   "label_threshold": 0.0025,
-  "trained_at": 1797294810,
-  "test_auc": 0.5663,
+  "trained_at": 1797862520,
+  "test_auc": 0.5696,
   "train_rows": 14659,
   "test_rows": 2588
 }
